@@ -69,6 +69,4 @@ Currently exploring and developing AI solutions, experimenting with modern archi
 - 💻 GitHub: [AbhishekSG2255](https://github.com/AbhishekSG2255)
 - 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/abhisheksg-ai-engineer)
 
----
 
-\<p align="center">   \<i>"Building intelligence, one model at a time."\</i> \</p>
