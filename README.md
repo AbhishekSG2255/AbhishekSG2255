@@ -1,6 +1,4 @@
-
-<!--
-**AbhishekSG2255/AbhishekSG2255** is # Hi, I'm Abhishek S G 👋
+# Hi, I'm Abhishek S G 👋
 
 ### AI/ML Engineer | Deep Learning | Computer Vision | LLM Development
 
@@ -66,9 +64,6 @@ Currently exploring and developing AI solutions, experimenting with modern archi
 - Computer Vision & Image Processing
 - Intelligent Automation
 
----
----
-
 ### 🤝 Let's Connect
 
 - 💻 GitHub: [AbhishekSG2255](https://github.com/AbhishekSG2255)
@@ -77,16 +72,3 @@ Currently exploring and developing AI solutions, experimenting with modern archi
 ---
 
 \<p align="center">   \<i>"Building intelligence, one model at a time."\</i> \</p>
-a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
